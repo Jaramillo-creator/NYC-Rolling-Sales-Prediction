@@ -48,8 +48,9 @@ from nyc_sales_pipeline import run_pipeline
 results, models, (X_test, y_test) = run_pipeline("nyc-rolling-sales.csv")
 print(results.to_string(index=False))
 
----
+```
 ## How To Run With Your Pipeline
+```bash
 from nyc_sales_pipeline import load_and_clean_sales, engineer_features
 from encoding_diagnostics import (
     summarize_cardinality_and_frequency,
