@@ -43,9 +43,35 @@ The rewritten pipeline (`nyc_sales_pipeline.py`) adds:
 ```bash
 pip install numpy pandas scikit-learn
 
-```bash
 from nyc_sales_pipeline import run_pipeline
 
 results, models, (X_test, y_test) = run_pipeline("nyc-rolling-sales.csv")
 print(results.to_string(index=False))
+
+---
+## How To Run With Your Pipeline
+from nyc_sales_pipeline import load_and_clean_sales, engineer_features
+from encoding_diagnostics import (
+    summarize_cardinality_and_frequency,
+    oof_smoothed_target_encoding,
+    group_kfold_diagnostics,
+)
+
+df = engineer_features(load_and_clean_sales("nyc-rolling-sales.csv"))
+
+freq_summary = summarize_cardinality_and_frequency(df)
+oof_feats, te_diag = oof_smoothed_target_encoding(df, smoothing=20.0)
+
+X = df.drop(columns=["SALE PRICE"])
+y = df["SALE PRICE"].to_numpy()
+
+# Reuse your HistGradientBoostingRegressor pipeline from nyc_sales_pipeline.py
+gkf_diag = group_kfold_diagnostics(hgb_estimator, X, y)
+
+print(freq_summary.to_string(index=False))
+print(te_diag.to_string(index=False))
+print(gkf_diag.to_string(index=False))
+
+
+
 
