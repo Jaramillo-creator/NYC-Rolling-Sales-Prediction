@@ -42,3 +42,10 @@ The rewritten pipeline (`nyc_sales_pipeline.py`) adds:
 
 ```bash
 pip install numpy pandas scikit-learn
+
+```bash
+from nyc_sales_pipeline import run_pipeline
+
+results, models, (X_test, y_test) = run_pipeline("nyc-rolling-sales.csv")
+print(results.to_string(index=False))
+
