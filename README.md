@@ -1,3 +1,8 @@
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-1.26%2B-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4%2B-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+
 # NYC Rolling Sales Prediction
 
 End-to-end machine learning pipeline and diagnostics for predicting New York City property transaction prices (`SALE PRICE`) from `nyc-rolling-sales.csv`, including data cleaning, leakage-safe preprocessing, domain feature engineering, log-space evaluation, and a rewritten modeling workflow.
