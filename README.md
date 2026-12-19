@@ -1,7 +1,7 @@
-[![Python](https://img.shields.io/badge/PYTHON-3.x-3776AB?style=for-the-badge&labelColor=FFD43B&logo=python&logoColor=FFD43B)](https://www.python.org/)
-[![NumPy](https://img.shields.io/badge/NUMPY-1.x-013243?style=for-the-badge&labelColor=4DABCF&logo=numpy&logoColor=4DABCF)](https://numpy.org/)
-[![pandas](https://img.shields.io/badge/PANDAS-2.x-150458?style=for-the-badge&labelColor=FFCA00&logo=pandas&logoColor=FFCA00)](https://pandas.pydata.org/)
-[![Matplotlib](https://img.shields.io/badge/MATPLOTLIB-3.x-11557C?style=for-the-badge&labelColor=FFB000&logo=matplotlib&logoColor=FFB000)](https://matplotlib.org/)
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&labelColor=FFD43B&logo=python&logoColor=FFD43B)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-1.x-013243?style=flat-square&labelColor=4DABCF&logo=numpy&logoColor=4DABCF)](https://numpy.org/)
+[![pandas](https://img.shields.io/badge/pandas-2.x-150458?style=flat-square&labelColor=FFCA00&logo=pandas&logoColor=FFCA00)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-3.x-11557C?style=flat-square&labelColor=FFB000&logo=matplotlib&logoColor=FFB000)](https://matplotlib.org/)
 
 # NYC Rolling Sales Prediction
 
